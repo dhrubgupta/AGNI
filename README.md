@@ -7,6 +7,11 @@ AGNI is an interactive Data Intelligence Platform built with Python and Streamli
 The project aims to simplify the initial stages of the data analysis workflow by bringing essential data inspection, cleaning, and analytical capabilities into one platform.
 
 ---
+## 🚀 Live Demo
+
+Try AGNI here: https://agni-data-intelligence.streamlit.app/
+
+---
 
 ## 🚀 Features
 
