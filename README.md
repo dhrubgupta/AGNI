@@ -53,16 +53,16 @@ The project aims to simplify the initial stages of the data analysis workflow by
 
 ## 🛠️ Technology Stack
 
-| Technology | Usage |
-|---|---|
-| Python | Core programming language |
-| Streamlit | Web application framework |
-| Pandas | Data manipulation |
-| NumPy | Numerical computation |
-| Matplotlib | Data visualization |
-| Seaborn | Statistical visualization |
-| OpenPyXL | Excel file handling |
-| Git & GitHub | Version control |
+| Technology   | Usage                     |
+|--------------|---------------------------|
+| Python       | Core programming language |
+| Streamlit    | Web application framework |
+| Pandas       | Data manipulation         |
+| NumPy        | Numerical computation     |
+| Matplotlib   | Data visualization        |
+| Seaborn      | Statistical visualization |
+| OpenPyXL     | Excel file handling       |
+| Git & GitHub | Version control           |
 
 ---
 
@@ -109,8 +109,8 @@ AGNI/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-```
+git clone https://github.com/dhrubgupta/AGNI.git
+cd AGNI
 
 ### 2. Navigate to the project directory
 
